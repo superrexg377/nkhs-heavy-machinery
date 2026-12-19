@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南港高工重機科｜互動學習探索站 — 看看重機械科學生都在學什麼！</title>
+  <meta name="description" content="臺北市立南港高工重機械科（全國唯一重機科）互動介紹網頁：透視挖掘機與重型機具構造、三年課程地圖、柴油引擎與液壓互動實驗室、國家技術士證照與未來升學就業進路。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hazard-strip" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="site-nav" aria-label="主導覽列">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <div class="brand-mark">重</div>
+        <div class="brand-title">
+          <strong>南港高工 重機科</strong>
+          <span>NKHS HEAVY MACHINERY</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="切換選單" aria-expanded="false">☰ 選單</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#blueprint">構造透視</a></li>
+        <li><a href="#curriculum">三年課綱</a></li>
+        <li><a href="#labs">工場實驗室</a></li>
+        <li><a href="#certifications">證照與檢定</a></li>
+        <li><a href="#future">升學就業</a></li>
+        <li><a href="#labs" class="nav-cta">⚙ 馬上動手體驗</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          全國唯一技術型高中「重機械科」・動力機械群
+        </div>
+        <h1>
+          不是騎紅牌機車，<br />
+          我們駕馭的是<span class="highlight">鋼鐵重機械</span>！
+        </h1>
+        <p class="hero-lead">
+          從拆裝大型柴油引擎、設計高壓液氣壓迴路，到實際駕駛挖掘機（怪手）、鏟裝機、堆高機與高空作業車——透過這個互動網頁，帶你一次看懂南港高工重機科三年到底在學什麼！
+        </p>
+
+        <div class="hero-actions">
+          <a href="#blueprint" class="btn btn-primary">🔍 透視重機械構造</a>
+          <a href="#labs" class="btn btn-outline-light">🧪 進入重機互動實驗室</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>全國唯一</strong>
+            <span>公私立技高唯一重機械專業科別</span>
+          </div>
+          <div class="stat-box">
+            <strong>4+ 大實車</strong>
+            <span>挖掘機、堆高機、鏟裝機、高空車實操</span>
+          </div>
+          <div class="stat-box">
+            <strong>丙／乙級</strong>
+            <span>02702 重機械修護與氣壓國家技術士</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Myth-Buster Widget -->
+      <aside class="myth-card" aria-label="迷思破解互動卡片">
+        <div class="myth-header">
+          <span class="myth-label">MYTH BUSTER // 迷思破解</span>
+          <div class="myth-switch" role="tablist" aria-label="切換迷思與真相">
+            <button class="myth-btn" data-mode="myth" role="tab" aria-selected="false">大眾誤解</button>
+            <button class="myth-btn active" data-mode="reality" role="tab" aria-selected="true">重機科真相</button>
+          </div>
+        </div>
+
+        <div class="myth-visual" id="myth-visual">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="myth-copy" id="myth-copy">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Interactive Heavy Machinery X-Ray Blueprint -->
+    <section class="section" id="blueprint">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">01 // INTERACTIVE MACHINE X-RAY</div>
+          <h2>點擊鋼鐵怪獸的每個部位，秒懂學生學什麼！</h2>
+          <p>
+            一台重型挖掘機，就是整個重機科三年課程的縮影。點擊藍圖上的 <strong>6 個發光節點</strong>，立即透視它對應的實習課程、檢修技術與國家證照。
+          </p>
+        </div>
+
+        <div class="blueprint-shell">
+          <!-- Left: Custom SVG Excavator Cutaway -->
+          <div class="blueprint-stage">
+            <div class="stage-toolbar">
+              <span class="stage-title-chip">BLUEPRINT // NKHS-EX200 重機械教學剖面</span>
+              <span class="stage-hint">👆 點擊圖中 1–6 號圓點探索對應課程</span>
+            </div>
+
+            <div class="xray-canvas-wrap">
+              <svg class="xray-svg" viewBox="0 0 760 460" role="img" aria-label="重型挖掘機透視構造圖">
+                <defs>
+                  <linearGradient id="catYellow" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ffc145" />
+                    <stop offset="100%" stop-color="#d98200" />
+                  </linearGradient>
+                  <linearGradient id="steelBody" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#334155" />
+                    <stop offset="100%" stop-color="#1e293b" />
+                  </linearGradient>
+                  <linearGradient id="cabGlass" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42" />
+                    <stop offset="100%" stop-color="#0284c7" stop-opacity="0.14" />
+                  </linearGradient>
+                  <linearGradient id="hydRod" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#e2e8f0" />
+                    <stop offset="50%" stop-color="#ffffff" />
+                    <stop offset="100%" stop-color="#94a3b8" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Ground Reference Line -->
+                <line x1="30" y1="414" x2="730" y2="414" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" />
+                <text x="42" y="434" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">GROUND DATUM 0.00m // HEAVY MACHINERY LAB</text>
+
+                <!-- Undercarriage / Tracks -->
+                <g id="part-undercarriage">
+                  <rect x="115" y="348" width="290" height="62" rx="31" fill="#1e293b" stroke="#64748b" stroke-width="3" />
+                  <rect x="135" y="362" width="250" height="34" rx="17" fill="#0f172a" stroke="#475569" stroke-width="2" />
+                  <!-- Sprocket & Idler & Rollers -->
+                  <circle cx="152" cy="379" r="19" fill="#334155" stroke="#f5a623" stroke-width="2.5" />
+                  <circle cx="152" cy="379" r="7" fill="#0f172a" />
+                  <circle cx="368" cy="379" r="19" fill="#334155" stroke="#94a3b8" stroke-width="2.5" />
+                  <circle cx="368" cy="379" r="7" fill="#0f172a" />
+                  <circle cx="204" cy="389" r="9" fill="#475569" />
+                  <circle cx="242" cy="389" r="9" fill="#475569" />
+                  <circle cx="280" cy="389" r="9" fill="#475569" />
+                  <circle cx="318" cy="389" r="9" fill="#475569" />
+                  <!-- Swing Bearing / Turntable -->
+                  <rect x="210" y="324" width="102" height="24" rx="4" fill="#475569" stroke="#94a3b8" stroke-width="1.5" />
+                </g>
+
+                <!-- Upper Structure / House -->
+                <g id="part-house">
+                  <!-- Counterweight + Rear Engine Hood -->
+                  <path d="M98 228 L255 228 L255 324 L112 324 Q90 324 90 296 L90 242 Q90 228 98 228 Z" fill="url(#catYellow)" stroke="#fef08a" stroke-opacity="0.4" stroke-width="1.5" />
+                  <!-- Counterweight stripe -->
+                  <path d="M90 286 L138 286 L138 324 L112 324 Q90 324 90 296 Z" fill="#1e293b" />
+                  <!-- Engine X-Ray Cutaway Window -->
+                  <rect x="122" y="242" width="114" height="62" rx="8" fill="#0b1322" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3" />
+                  <!-- Stylized 4-Cyl Diesel Block inside cutaway -->
+                  <rect x="136" y="256" width="84" height="36" rx="4" fill="#1e293b" stroke="#f5a623" stroke-width="1.5" />
+                  <rect x="144" y="262" width="12" height="22" rx="2" fill="#f5a623" opacity="0.85" />
+                  <rect x="162" y="262" width="12" height="22" rx="2" fill="#f5a623" opacity="0.85" />
+                  <rect x="180" y="262" width="12" height="22" rx="2" fill="#f5a623" opacity="0.85" />
+                  <rect x="198" y="262" width="12" height="22" rx="2" fill="#f5a623" opacity="0.85" />
+                  <!-- Exhaust stack -->
+                  <path d="M164 228 L164 196 L154 188" fill="none" stroke="#94a3b8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <!-- Hydraulic Pump Bay (mid chassis) -->
+                  <rect x="255" y="256" width="132" height="68" rx="6" fill="url(#steelBody)" stroke="#64748b" stroke-width="1.5" />
+                  <!-- Hydraulic lines glowing cyan/amber -->
+                  <path d="M236 276 L278 276 L278 296 L354 296" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6 4" />
+                  <circle cx="294" cy="296" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+                  <circle cx="294" cy="296" r="5" fill="#38bdf8" />
+                </g>
+
+                <!-- Operator Cab (ECU & Controls) -->
+                <g id="part-cab">
+                  <path d="M258 148 L368 148 Q382 148 386 164 L402 256 L258 256 Z" fill="#1e293b" stroke="#f5a623" stroke-width="2.5" />
+                  <!-- Glass -->
+                  <path d="M270 160 L362 160 Q372 160 376 172 L388 238 L270 238 Z" fill="url(#cabGlass)" stroke="#7dd3fc" stroke-width="1.2" />
+                  <!-- Seat & Joysticks inside cab -->
+                  <rect x="290" y="206" width="24" height="30" rx="4" fill="#475569" />
+                  <line x1="336" y1="234" x2="342" y2="206" stroke="#f5a623" stroke-width="3.5" stroke-linecap="round" />
+                  <line x1="354" y1="234" x2="360" y2="208" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+                  <!-- Cab roof beacon -->
+                  <rect x="305" y="138" width="16" height="10" rx="3" fill="#f5a623" />
+                </g>
+
+                <!-- Boom, Stick (Arm), Hydraulic Cylinders, and Bucket -->
+                <g id="part-boom">
+                  <!-- Main Boom -->
+                  <path d="M372 284 L486 116 Q500 96 522 108 L592 146 L576 174 L512 146 L402 308 Z" fill="url(#catYellow)" stroke="#fef08a" stroke-opacity="0.45" stroke-width="1.5" />
+                  <!-- Boom Hydraulic Cylinder -->
+                  <line x1="398" y1="294" x2="466" y2="196" stroke="#1e293b" stroke-width="14" stroke-linecap="round" />
+                  <line x1="454" y1="214" x2="488" y2="164" stroke="url(#hydRod)" stroke-width="7" stroke-linecap="round" />
+                  <!-- High-pressure hoses along boom -->
+                  <path d="M354 296 Q418 228 494 128 Q530 120 584 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 4" />
+
+                  <!-- Arm Hydraulic Cylinder -->
+                  <line x1="510" y1="112" x2="578" y2="122" stroke="#1e293b" stroke-width="12" stroke-linecap="round" />
+                  <line x1="572" y1="121" x2="612" y2="128" stroke="url(#hydRod)" stroke-width="6" stroke-linecap="round" />
+
+                  <!-- Stick / Arm -->
+                  <path d="M582 140 L622 126 L652 292 L624 298 Z" fill="url(#catYellow)" stroke="#fef08a" stroke-opacity="0.45" stroke-width="1.5" />
+
+                  <!-- Bucket Hydraulic Cylinder -->
+                  <line x1="620" y1="176" x2="646" y2="254" stroke="#1e293b" stroke-width="10" stroke-linecap="round" />
+                  <line x1="642" y1="244" x2="656" y2="288" stroke="url(#hydRod)" stroke-width="5" stroke-linecap="round" />
+
+                  <!-- Bucket -->
+                  <path d="M620 294 L668 294 L696 346 Q682 374 636 376 L588 358 L602 332 L630 338 Z" fill="#334155" stroke="#94a3b8" stroke-width="2" />
+                  <!-- Bucket Teeth -->
+                  <polygon points="588,358 570,368 594,370" fill="#f5a623" />
+                  <polygon points="602,366 586,378 610,378" fill="#f5a623" />
+                  <polygon points="620,372 608,386 630,382" fill="#f5a623" />
+
+                  <!-- Pivot Pins -->
+                  <circle cx="386" cy="292" r="8" fill="#0f172a" stroke="#e2e8f0" stroke-width="2" />
+                  <circle cx="588" cy="154" r="8" fill="#0f172a" stroke="#e2e8f0" stroke-width="2" />
+                  <circle cx="636" cy="295" r="7" fill="#0f172a" stroke="#e2e8f0" stroke-width="2" />
+                </g>
+
+                <!-- 6 Interactive Hotspots -->
+                <g class="hotspot-group active" data-hotspot="engine" tabindex="0" role="button" aria-label="1 柴油引擎室">
+                  <circle class="hotspot-pulse" cx="178" cy="272" r="15" />
+                  <circle class="hotspot-dot" cx="178" cy="272" r="12" />
+                  <text class="hotspot-num" x="178" y="272">1</text>
+                </g>
+
+                <g class="hotspot-group" data-hotspot="hydraulic" tabindex="0" role="button" aria-label="2 液壓泵與油壓系統">
+                  <circle class="hotspot-pulse" cx="294" cy="296" r="15" />
+                  <circle class="hotspot-dot" cx="294" cy="296" r="12" />
+                  <text class="hotspot-num" x="294" y="296">2</text>
+                </g>
+
+                <g class="hotspot-group" data-hotspot="electronics" tabindex="0" role="button" aria-label="3 駕駛艙與電控系統">
+                  <circle class="hotspot-pulse" cx="332" cy="198" r="15" />
+                  <circle class="hotspot-dot" cx="332" cy="198" r="12" />
+                  <text class="hotspot-num" x="332" y="198">3</text>
+                </g>
+
+                <g class="hotspot-group" data-hotspot="chassis" tabindex="0" role="button" aria-label="4 底盤履帶與傳動系統">
+                  <circle class="hotspot-pulse" cx="258" cy="374" r="15" />
+                  <circle class="hotspot-dot" cx="258" cy="374" r="12" />
+                  <text class="hotspot-num" x="258" y="374">4</text>
+                </g>
+
+                <g class="hotspot-group" data-hotspot="boom" tabindex="0" role="button" aria-label="5 油壓臂與工作裝置">
+                  <circle class="hotspot-pulse" cx="508" cy="148" r="15" />
+                  <circle class="hotspot-dot" cx="508" cy="148" r="12" />
+                  <text class="hotspot-num" x="508" y="148">5</text>
+                </g>
+
+                <g class="hotspot-group" data-hotspot="operation" tabindex="0" role="button" aria-label="6 重機實車操作與工安">
+                  <circle class="hotspot-pulse" cx="642" cy="336" r="15" />
+                  <circle class="hotspot-dot" cx="642" cy="336" r="12" />
+                  <text class="hotspot-num" x="642" y="336">6</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="hotspot-pills" id="hotspot-pills" role="tablist" aria-label="重機械子系統快速切換">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <!-- Right: Inspector Card -->
+          <div class="blueprint-inspector" id="blueprint-inspector" aria-live="polite">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <!-- 4 Flagship Machines Fleet -->
+        <div class="fleet-section">
+          <div class="fleet-header">
+            <h3>🚜 校內實習工場與戶外實作場：學生親手操作的四大重型機具</h3>
+            <span class="mono" style="font-size:0.82rem; color: var(--text-muted);">REAL EQUIPMENT TRAINING</span>
+          </div>
+          <div class="fleet-grid" id="fleet-grid">
+            <!-- Populated by app.js -->
+          </div>
+
+          <!-- Bonus link to local 3D Excavator Simulator -->
+          <div class="sim-banner">
+            <div class="sim-banner-text">
+              <h4>🎮 想直接開開看怪手嗎？體驗本站附設的 3D 液壓挖掘機模擬器！</h4>
+              <p>完整支援 Y 模式 (JIS/ISO)、K 模式、M 模式液壓先導切換閥，挑戰砂石車裝載與精準開溝任務。</p>
+            </div>
+            <a href="../excavator-sim/index.html" class="btn btn-primary" target="_blank" rel="noopener">啟動 3D 挖掘機模擬器 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 3-Year Curriculum Roadmap + Dynamic Skill Radar -->
+    <section class="section" id="curriculum" style="background: #ebf0f6;">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">02 // 3-YEAR CURRICULUM ROADMAP</div>
+          <h2>三年學什麼？從引擎基礎一路進階到重機大師</h2>
+          <p>
+            切換<strong>高一、高二、高三</strong>分頁，點擊每張課程卡片展開「實際動手內容與工具」，並觀察右側「五大核心戰力雷達圖」的逐年成長！
+          </p>
+        </div>
+
+        <div class="curriculum-controls">
+          <div class="grade-tabs" role="tablist" aria-label="年級選擇">
+            <button class="grade-tab active" data-grade="1" role="tab" aria-selected="true">
+              <span class="year-num">G1</span> 高一：引擎與基礎
+            </button>
+            <button class="grade-tab" data-grade="2" role="tab" aria-selected="false">
+              <span class="year-num">G2</span> 高二：電控、底盤與液氣壓
+            </button>
+            <button class="grade-tab" data-grade="3" role="tab" aria-selected="false">
+              <span class="year-num">G3</span> 高三：重機實操與乙級進階
+            </button>
+          </div>
+
+          <div class="filter-pills" id="course-filters" role="group" aria-label="課程類型篩選">
+            <button class="filter-pill active" data-filter="all">全部課程</button>
+            <button class="filter-pill" data-filter="practice">實習實作</button>
+            <button class="filter-pill" data-filter="theory">專業學科</button>
+            <button class="filter-pill" data-filter="cert">證照導向</button>
+            <button class="filter-pill" data-filter="industry">產學特色</button>
+          </div>
+        </div>
+
+        <div class="curriculum-layout">
+          <div>
+            <div class="grade-summary-banner" id="grade-summary">
+              <!-- Populated by app.js -->
+            </div>
+            <div class="course-grid" id="course-grid">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <!-- Dynamic Skill Radar Panel -->
+          <aside class="radar-card">
+            <h3 id="radar-title">高一核心能力養成雷達</h3>
+            <p id="radar-subtitle">依據動力機械群 108 課綱與重機科實習進度呈現累積能力指標。</p>
+            <svg class="radar-svg" id="skill-radar" viewBox="0 0 320 290" aria-label="能力成長雷達圖"></svg>
+            <div class="skill-bars" id="skill-bars">
+              <!-- Populated by app.js -->
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Workshop Mini-Labs -->
+    <section class="section section-dark" id="labs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">03 // HANDS-ON WORKSHOP SIMULATORS</div>
+          <h2>重機工場動手玩！三大互動實習模擬台</h2>
+          <p>
+            與其看文字，不如親手操作重機科最經典的三個實習主題：<strong>柴油壓燃引擎</strong>、<strong>液壓倍力油路</strong>，以及<strong>技術士術科故障排除與分厘卡量測</strong>！
+          </p>
+        </div>
+
+        <div class="lab-tabs" role="tablist" aria-label="選擇互動實習實驗室">
+          <button class="lab-tab active" data-lab="diesel" role="tab" aria-selected="true">
+            <span class="lab-tab-tag">LAB 01 // 高一引擎實習</span>
+            <strong>柴油引擎四行程模擬台</strong>
+            <small>觀察無火星塞「高壓壓燃」與轉速動力變化</small>
+          </button>
+          <button class="lab-tab" data-lab="hydraulic" role="tab" aria-selected="false">
+            <span class="lab-tab-tag">LAB 02 // 高二液氣壓實習</span>
+            <strong>液壓動力與帕斯卡倍力台</strong>
+            <small>控制換向閥推動油缸，舉起數噸重怪手大臂</small>
+          </button>
+          <button class="lab-tab" data-lab="exam" role="tab" aria-selected="false">
+            <span class="lab-tab-tag">LAB 03 // 高三檢定實戰</span>
+            <strong>檢定術科：排錯 ＆ 精密量測</strong>
+            <small>親手排查柴油發動故障、挑戰 0.01mm 分厘卡讀值</small>
+          </button>
+        </div>
+
+        <!-- LAB 1: Diesel 4-Stroke Engine Simulator -->
+        <div class="lab-panel active" id="lab-diesel">
+          <div class="lab-grid">
+            <div class="sim-viewport">
+              <canvas class="sim-canvas" id="diesel-canvas"></canvas>
+              <div class="telemetry-strip">
+                <div class="tele-box">
+                  <span>當前行程</span>
+                  <strong id="diesel-stroke-name">進氣行程</strong>
+                </div>
+                <div class="tele-box">
+                  <span>引擎轉速</span>
+                  <strong id="diesel-rpm-val">1200 RPM</strong>
+                </div>
+                <div class="tele-box">
+                  <span>缸內溫度</span>
+                  <strong id="diesel-temp-val">85 °C</strong>
+                </div>
+                <div class="tele-box">
+                  <span>氣缸壓力</span>
+                  <strong id="diesel-press-val">0.1 MPa</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-controls">
+              <h3>柴油引擎檢修教學台</h3>
+              <div class="control-block">
+                <div class="control-label">
+                  <span>油門 / 噴油量調節</span>
+                  <span class="mono" id="diesel-rpm-label">1200 RPM</span>
+                </div>
+                <input type="range" class="range-input" id="diesel-rpm" min="600" max="2600" step="50" value="1200" />
+              </div>
+
+              <div class="control-block">
+                <div class="control-label">
+                  <span>運轉檢視模式（慢動作解析）</span>
+                </div>
+                <div class="seg-buttons cols-2">
+                  <button class="seg-btn active" id="diesel-play-btn">▶ 連續運轉</button>
+                  <button class="seg-btn" id="diesel-slow-btn">🐢 教學慢速 (0.25x)</button>
+                </div>
+              </div>
+
+              <div class="control-block">
+                <div class="control-label">
+                  <span>點擊鎖定單一行程教學</span>
+                </div>
+                <div class="seg-buttons" id="diesel-stroke-btns">
+                  <button class="seg-btn" data-stroke="0">1.進氣</button>
+                  <button class="seg-btn" data-stroke="1">2.壓縮</button>
+                  <button class="seg-btn" data-stroke="2">3.動力</button>
+                  <button class="seg-btn" data-stroke="3">4.排氣</button>
+                </div>
+              </div>
+
+              <div class="lab-callout" id="diesel-explain">
+                <strong>💡 為什麼重機械都用柴油引擎？</strong>
+                柴油引擎<strong>沒有火星塞</strong>！靠高達 16:1~22:1 的壓縮比將空氣壓縮至 500°C 以上，再由高壓噴油嘴噴入霧化柴油瞬間自燃，產生極強的<strong>低轉速大扭力</strong>，最適合驅動數十噸的怪手與卡車！
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAB 2: Hydraulic Circuit & Pascal Law Simulator -->
+        <div class="lab-panel" id="lab-hydraulic">
+          <div class="lab-grid">
+            <div class="sim-viewport">
+              <canvas class="sim-canvas" id="hydraulic-canvas"></canvas>
+              <div class="telemetry-strip">
+                <div class="tele-box">
+                  <span>系統油壓 (P)</span>
+                  <strong id="hyd-pressure-out">18.0 MPa</strong>
+                </div>
+                <div class="tele-box">
+                  <span>活塞面積 (A)</span>
+                  <strong id="hyd-area-out">50.3 cm²</strong>
+                </div>
+                <div class="tele-box">
+                  <span>油缸推力 (F=P×A)</span>
+                  <strong id="hyd-force-out">9.2 噸力</strong>
+                </div>
+                <div class="tele-box">
+                  <span>大臂舉升角</span>
+                  <strong id="hyd-angle-out">24°</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-controls">
+              <h3>液壓迴路與油缸控制實習台</h3>
+
+              <div class="control-block">
+                <div class="control-label">
+                  <span>4/3 方向控制閥（操作桿）</span>
+                  <span class="mono" id="hyd-valve-state">中立鎖定</span>
+                </div>
+                <div class="seg-buttons cols-3" id="hyd-valve-btns">
+                  <button class="seg-btn" data-valve="extend">⬆ 伸出舉升</button>
+                  <button class="seg-btn active-cyan" data-valve="neutral">⏸ 中立保持</button>
+                  <button class="seg-btn" data-valve="retract">⬇ 收回下降</button>
+                </div>
+              </div>
+
+              <div class="control-block">
+                <div class="control-label">
+                  <span>主泵溢流閥設定壓力 (MPa)</span>
+                  <span class="mono" id="hyd-pressure-label">18 MPa</span>
+                </div>
+                <input type="range" class="range-input" id="hyd-pressure" min="5" max="32" step="1" value="18" />
+              </div>
+
+              <div class="control-block">
+                <div class="control-label">
+                  <span>更換液壓缸缸徑（觀察面積倍力效應）</span>
+                </div>
+                <div class="seg-buttons cols-3" id="hyd-bore-btns">
+                  <button class="seg-btn" data-bore="60">Ø60 mm 小型</button>
+                  <button class="seg-btn active" data-bore="80">Ø80 mm 標準</button>
+                  <button class="seg-btn" data-bore="110">Ø110 mm 重載</button>
+                </div>
+              </div>
+
+              <div class="lab-callout">
+                <strong>💡 高二液氣壓實習核心：帕斯卡原理 (F = P × A)</strong>
+                液壓油幾乎不可壓縮！當幫浦建立 <strong>20~30 MPa</strong> 高壓油路（紅色管線），只要透過駕駛室內小小的換向閥，就能產生<strong>超過 10~25 噸的推力</strong>，輕鬆舉起大型怪手挖斗與重物。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAB 3: Skill Test Fault Diagnosis & Micrometer -->
+        <div class="lab-panel" id="lab-exam">
+          <div class="sublab-switch">
+            <button class="seg-btn active" data-sublab="fault">🔧 術科考站一：柴油引擎無法發動排錯</button>
+            <button class="seg-btn" data-sublab="micrometer">📏 術科考站五：外徑分厘卡精密量測 (0.01mm)</button>
+          </div>
+
+          <!-- Sub-lab A: Fault Diagnosis -->
+          <div id="sublab-fault">
+            <div class="diag-layout">
+              <div class="diag-console">
+                <div class="scenario-bar" id="diag-scenarios">
+                  <button class="seg-btn active" data-case="0">考題 1：供油無力發不動</button>
+                  <button class="seg-btn" data-case="1">考題 2：馬達毫無反應</button>
+                  <button class="seg-btn" data-case="2">考題 3：冷車白煙難啟動</button>
+                </div>
+
+                <div class="engine-status-card">
+                  <div class="status-light-row">
+                    <strong id="diag-case-title">情境一：檢定台柴油引擎轉動順暢但無法點火</strong>
+                    <span class="status-lamp fault" id="diag-lamp">● 引擎故障未排除</span>
+                  </div>
+                  <p id="diag-case-desc" style="font-size:0.88rem; color:#cbd5e1;">
+                    啟動馬達帶動曲軸轉速正常，但排氣管沒有黑煙、完全點不著。請善用右側檢測工具找出真正原因並執行正確處置！
+                  </p>
+                </div>
+
+                <div class="diag-log" id="diag-log" aria-live="polite">
+                  <div>[系統就緒] 歡迎進入重機械修護(02702) 故障排除模擬考站，請先使用儀器檢測。</div>
+                </div>
+
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                  <button class="btn btn-primary" id="btn-crank-engine" style="flex:1;">🔑 轉動鑰匙嘗試發動引擎</button>
+                  <button class="btn btn-outline-light" id="btn-reset-diag">↺ 重置本題</button>
+                </div>
+              </div>
+
+              <div class="lab-controls">
+                <h3>步驟 1：使用量測儀器診斷</h3>
+                <div class="tool-grid">
+                  <button class="tool-btn" data-diag-action="check-battery">
+                    <strong>⚡ 數位三用電錶</strong>
+                    <small>量測 24V 雙電瓶電壓</small>
+                  </button>
+                  <button class="tool-btn" data-diag-action="check-fuel">
+                    <strong>⛽ 檢查低壓油路與放氣螺絲</strong>
+                    <small>確認是否混入空氣/阻塞</small>
+                  </button>
+                  <button class="tool-btn" data-diag-action="check-glow">
+                    <strong>🔥 預熱塞電阻檢測</strong>
+                    <small>量測預熱迴路是否斷路</small>
+                  </button>
+                  <button class="tool-btn" data-diag-action="check-starter">
+                    <strong>🔌 檢查起動繼電器與保險絲</strong>
+                    <small>測試控制線路導通性</small>
+                  </button>
+                </div>
+
+                <h3 style="margin-top:6px;">步驟 2：執行維修處置</h3>
+                <div class="tool-grid">
+                  <button class="tool-btn" data-diag-fix="bleed-fuel">
+                    <strong>🛠 手壓泵排放燃油空氣</strong>
+                    <small>鎖緊放氣螺絲並建立油壓</small>
+                  </button>
+                  <button class="tool-btn" data-diag-fix="replace-fuse">
+                    <strong>🛠 更換熔斷之主保險絲</strong>
+                    <small>恢復起動馬達控制供電</small>
+                  </button>
+                  <button class="tool-btn" data-diag-fix="replace-glow">
+                    <strong>🛠 更換斷路預熱塞</strong>
+                    <small>恢復冷車預熱點火溫度</small>
+                  </button>
+                  <button class="tool-btn" data-diag-fix="charge-batt">
+                    <strong>🛠 更換/跨接 24V 電瓶</strong>
+                    <small>補足啟動電流</small>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-lab B: Micrometer Precision Reading -->
+          <div id="sublab-micrometer" style="display:none;">
+            <div class="lab-grid">
+              <div class="sim-viewport">
+                <canvas class="sim-canvas" id="micrometer-canvas"></canvas>
+                <div class="telemetry-strip">
+                  <div class="tele-box">
+                    <span>待測零件</span>
+                    <strong id="micro-part-name">活塞銷外徑</strong>
+                  </div>
+                  <div class="tele-box">
+                    <span>量具規格</span>
+                    <strong>0–25 mm</strong>
+                  </div>
+                  <div class="tele-box">
+                    <span>最小讀值</span>
+                    <strong>0.01 mm</strong>
+                  </div>
+                  <div class="tele-box">
+                    <span>挑戰狀態</span>
+                    <strong id="micro-score">0 / 3 題</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lab-controls">
+                <h3>外徑分厘卡讀值挑戰</h3>
+                <p style="font-size:0.86rem; color:#cbd5e1;">
+                  在重機械引擎檢修中，零件磨耗差 <strong>0.03 mm</strong> 就可能造成漏氣或機油失壓！觀察左側放大刻度：<br />
+                  ① <strong>上方主尺</strong>每格 = <code>1.00 mm</code><br />
+                  ② <strong>下方半毫米線</strong>露出 = <code>+0.50 mm</code><br />
+                  ③ <strong>右側旋轉套筒</strong>對齊基準線每格 = <code>0.01 mm</code>
+                </p>
+
+                <div class="control-block">
+                  <div class="control-label">
+                    <span>自由試轉練習模式（拖動觀察刻度變化）</span>
+                    <span class="mono" id="micro-mode-badge">測驗鎖定中</span>
+                  </div>
+                  <div class="seg-buttons cols-2">
+                    <button class="seg-btn active" id="micro-mode-quiz">🎯 考題讀值測驗</button>
+                    <button class="seg-btn" id="micro-mode-free">🔧 自由旋轉教學</button>
+                  </div>
+                </div>
+
+                <div id="micro-free-controls" style="display:none;" class="control-block">
+                  <div class="control-label">
+                    <span>旋轉套筒位置</span>
+                    <span class="mono" id="micro-live-val">12.74 mm</span>
+                  </div>
+                  <input type="range" class="range-input" id="micro-slider" min="0" max="25" step="0.01" value="12.74" />
+                </div>
+
+                <div id="micro-quiz-controls" class="control-block">
+                  <label class="control-label" for="micro-answer">輸入你讀出的毫米數值 (mm)：</label>
+                  <div class="micro-input-row">
+                    <input type="number" step="0.01" id="micro-answer" class="micro-input" placeholder="例如 14.68" />
+                    <button class="btn btn-primary" id="micro-submit">送出核對</button>
+                  </div>
+                  <div class="micro-feedback" id="micro-feedback"></div>
+                  <div style="display:flex; gap:10px; margin-top:4px;">
+                    <button class="seg-btn" id="micro-hint-btn" style="flex:1;">💡 顯示讀數拆解提示</button>
+                    <button class="seg-btn" id="micro-next-btn" style="flex:1;">🎲 換下一題零件</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Certifications & 5-Station Exam Explorer -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">04 // NATIONAL CERTIFICATIONS</div>
+          <h2>三年帶走的不只是文憑，更是含金量滿點的國家證照</h2>
+          <p>
+            重機科課程與勞動部技能檢定緊密結合，由丙級打底、高三衝刺「重機械修護乙級」，升學技優加分、就業即戰力一次到位！
+          </p>
+        </div>
+
+        <div class="cert-grid" id="cert-grid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="stations-box">
+          <div class="stations-head">
+            <h3>🏆 透視勞動部「重機械修護（引擎）02702」術科五大考站</h3>
+            <span class="mono" style="font-size:0.82rem; color:var(--amber-600); font-weight:800;">5 STATIONS ・ 全數及格達標</span>
+          </div>
+
+          <div class="stations-tabs" id="station-tabs" role="tablist">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="station-detail" id="station-detail" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Future Pathways & Interactive Aptitude Quiz -->
+    <section class="section" id="future" style="background: #ebf0f6;">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">05 // FUTURE PATHWAYS & APTITUDE CHECK</div>
+          <h2>讀重機科未來能做什麼？30 秒測出你的專屬工程定位！</h2>
+          <p>
+            重型機械與動力系統人才長期供不應求。不論想繼續攻讀國立科技大學，或是進入頂尖重車、工程機械與智慧自動化產業，重機科都能給你紮實起跑點。
+          </p>
+        </div>
+
+        <div class="future-grid">
+          <!-- Left: Education & Career Pathways -->
+          <div class="pathway-card">
+            <h3 style="font-size:1.25rem; font-weight:900; margin-bottom:12px;">升學 × 就業雙軌發展地圖</h3>
+            <div class="pathway-switch" role="tablist">
+              <button class="pathway-btn active" data-pathway="study" role="tab" aria-selected="true">🎓 升學進路（科大）</button>
+              <button class="pathway-btn" data-pathway="career" role="tab" aria-selected="false">💼 職涯出路（產業）</button>
+            </div>
+            <div class="pathway-list" id="pathway-list">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <!-- Right: Interactive Aptitude Quiz -->
+          <div class="quiz-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <h3 style="font-size:1.25rem; font-weight:900;">🧭 我適合讀重機科嗎？互動快測</h3>
+              <span class="mono" id="quiz-step-label" style="font-size:0.82rem; color:var(--amber-600); font-weight:800;">Q1 / 5</span>
+            </div>
+            <div class="quiz-progress-track">
+              <div class="quiz-progress-fill" id="quiz-progress"></div>
+            </div>
+            <div id="quiz-body">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>臺北市立南港高級工業職業學校｜重機械科（互動介紹與教學體驗網頁）</strong>
+        <p style="margin-top:4px;">內容依據動力機械群 108 課綱、南港高工重機科特色課程與勞動部 02702 重機械修護職類規範整理，實際開課與檢定細則請以學校最新公告為準。</p>
+      </div>
+      <div>
+        <a href="#top" class="btn btn-outline-light" style="padding:8px 14px; font-size:0.84rem;">↑ 回到頂端</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="labs.js"></script>
+</body>
+</html>
